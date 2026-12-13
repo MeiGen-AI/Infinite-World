@@ -26,6 +26,8 @@
 
 ---
 
+> **Update:** A Jittor implementation of the full inference pipeline is now available on the [`jittor` branch](https://github.com/MeiGen-AI/Infinite-World/tree/jittor) — see [`jittor/README.md`](https://github.com/MeiGen-AI/Infinite-World/blob/jittor/jittor/README.md).
+
 ## Highlights
 
 **Infinite-World** is a robust interactive world model with:
